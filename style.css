@@ -1,0 +1,442 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    scroll-behavior: smooth;
+    font-family: 'poppins';
+}
+
+:root {
+    --background: white;
+    --second-background: aliceblue;
+}
+
+body {
+    min-height: 100vh;
+    background-color: aliceblue;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 2em 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    z-index: 1000;
+    backdrop-filter: blur(10%);
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    gap: 3em;
+}
+
+nav ul a {
+    color: blueviolet;
+    opacity: 0.7;
+    transition: 0.2s ease-in-out;
+}
+
+nav ul a:hover {
+    opacity: 1;
+    color: #ffc8fb;
+}
+
+.logo {
+    color: blueviolet;
+    font-size: 2em;
+    font-weight: 800;
+    opacity: 0.8;
+    transition: 0.2s ease-in-out;
+}
+
+.logo:hover {
+    opacity: 1;
+}
+
+.btn {
+    padding: 0.5em 1em;
+    color: blueviolet;
+    font-weight: 500;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border: 2px solid blueviolet;
+    border-radius: 0.5em;
+    font-size: 1.1em;
+    transition: 0.3s ease-in-out;
+}
+
+.btn:hover {
+    background-color: blueviolet;
+    color: aliceblue;
+}
+
+span {
+    background: linear-gradient(to right, #ffc8fb, #ff92c2);
+    background-clip: text;
+    color: transparent;
+}
+
+#menu {
+    color: blueviolet;
+    display: none;
+    font-size: 3em;
+}
+
+section {
+    min-height: 100vh;
+    padding: 5% 15%;
+}
+
+#Home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+    color: blueviolet;
+}
+
+#Home img {
+    width: 20vw;
+    border-radius: 50%;
+    margin-top: 7em;
+}
+
+.info-box {
+    flex-direction: column;
+    display: flex;
+    text-align: center;
+    gap: o.5em;
+    max-width: 600px;
+}
+
+.info-box h1 {
+    font-size: 5em;
+    font-weight: 500;
+}
+
+.info-box h3 {
+    font-size: 2em;
+    font-weight: 400;
+}
+
+.info-box p {
+    opacity: 0.7;
+}
+
+.btn-logo {
+    display: flex;
+    gap: 1em;
+}
+
+::-webkit-scrollbar {
+    background-color: var(--background);
+    width: 20px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(to bottom, #ffc8fb, #ff92c2)
+}
+
+#about {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5em;
+}
+
+#about img {
+    width: 30vw;
+    border-radius: 1em;
+}
+
+.about-box {
+    display: flex;
+    text-align: left;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.about-box h1 {
+    font-size: 5em;
+}
+
+.about-box p {
+    color: blueviolet;
+    opacity: 0.8;
+}
+
+.skills {
+    display: flex;
+    text-align: left;
+    gap: 10em;
+}
+
+.skills ul {
+    font-size: 1.3em;
+    font-weight: 500;
+    display: flex;
+    color: blueviolet;
+    align-items: baseline;
+    opacity: 0.8;
+    flex-direction: column;
+}
+
+.skills ul li span {
+    display: flex;
+    align-items: center;
+    font-size: 1.2em;
+    gap: 0.5em;
+    transition: 0.3s ease-in-out;
+}
+
+.skills ul li span:hover {
+    transform: translateX(10px);
+}
+
+.skills ul li i {
+    font-size: 1.2em;
+}
+
+.about-box h2 {
+    font-size: 2.5em;
+}
+
+#services {
+    background-color: aliceblue;
+}
+
+.header {
+    text-align: center;
+    font-size: 5em;
+    margin: 0.5em 0;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2em;
+}
+
+.box {
+    border: 3px rgb(229, 213, 245);
+    border-radius: 0.5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    object-fit: cover;
+    padding: 3em;
+    gap: 2em;
+    color: blueviolet;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.box:hover {
+    border: solid blueviolet;
+}
+
+.box p {
+    opacity: 0.8;
+}
+
+.box h1 {
+    font-size: 2em;
+}
+
+.box img {
+    min-width: 25px;
+    border-radius: 0.5em;
+}
+
+#Contact {
+    background-color: aliceblue;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2em;
+}
+
+form .input-box {
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    gap: 1em;
+}
+
+.input-box span {
+    font-size: 1.5em;
+}
+
+form input {
+    font-size: 1.3em;
+    padding: 1em 5em;
+    border-radius: 0.5em;
+    border: none;
+    outline: none;
+}
+
+form input:focus {
+    background-color: rgb(155, 154, 154);
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10em;
+    background-color: blueviolet;
+    bottom: 0;
+    width: 100%;
+    padding: 5em 15%;
+}
+
+.col-left {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.col-box {
+    display: flex;
+    gap: 1em;
+}
+
+.col-box i {
+    font-size: 2em;
+}
+
+.col-box span {
+    font-size: 1.2em;
+}
+
+.col-right {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    color: white;
+    max-width: 500px;
+}
+
+.col-right span {
+    font-size: 1.3em;
+}
+
+.col-right .icons {
+    display: flex;
+    align-items: baseline;
+    justify-content: left;
+    gap: 1em;
+}
+
+.col-right .icons i {
+    font-size: 2em;
+    transition: 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+.icons i:hover {
+    color: rgb(171, 170, 172);
+}
+
+
+@media (max-width: 968px) {
+    section {
+        padding: 8em 15%;
+    }
+
+    nav .btn {
+        display: none;
+    }
+
+    #menu {
+        display: block;
+    }
+
+    .links {
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 100%;
+        padding: 1em 3em;
+        display: flex;
+        flex-direction: column;
+        color: white;
+        text-align: center;
+        background-color: rgba(137, 43, 226, 0.308);
+        display: none;
+    }
+
+    .links a {
+        display: block;
+        margin: 2em 0;
+        font-size: 1.2em;
+        color: white;
+    }
+
+    .links.active {
+        display: block;
+    }
+
+}
+
+@media (max-width:800px) {
+    #home h1 {
+        font-size: 2.5em;
+    }
+
+    #home h3 {
+        font-size: 1.5em;
+    }
+
+    #home img {
+        width: 32vw;
+    }
+
+    #about {
+        flex-direction: column;
+    }
+
+    #about img {
+        width: 24vw;
+    }
+
+    #about .skills {
+        gap: 3em;
+    }
+
+    #services .header {
+        font-size: 3em;
+    }
+
+    #contact .header {
+        font-size: 3em;
+    }
+
+    #contact .input-box span {
+        font-size: 1.2em;
+    }
+
+    .input-box input {
+        padding: 0.5em 1em;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: baseline;
+        gap: 5em;
+    }
+}
